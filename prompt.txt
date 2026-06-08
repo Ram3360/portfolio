@@ -1,0 +1,26 @@
+Act as an expert frontend web designer and developer. Create a stunning, modern, and highly attractive single-page portfolio website using clean semantic HTML5 and modern CSS3 (Flexbox/Grid, smooth transitions, and responsive design). 
+
+The portfolio must be fully coded (not an image) so that it is easy to modify and enhance in the future.
+
+Design & Layout Requirements:
+1. Color Scheme: A sleek dual-tone theme using Deep Black/Dark Charcoal as the primary background and Vibrant Purple/Neon Purple as the accent color for highlights, borders, buttons, and links.
+2. Top-Left Corner: Include a clean, circular placeholder for a profile image (use a standard placeholder URL like https://via.placeholder.com/150 or a modern avatar SVG that I can easily replace later with my own image file).
+3. Header Navigation (Top Right/Center): Display my contact details horizontally with clean, modern minimal icons (you can use FontAwesome or inline SVGs):
+   - Email: [Insert your email here]
+   - Phone: [Insert your phone number here]
+   - GitHub: "Ram3360" (Must hyper-link to: https://github.com/Ram3360)
+   - LinkedIn: "Ram Prasath" (Must hyper-link directly to: https://www.linkedin.com/in/ram-prasath-73abb3291?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+   *Ensure all social icons/links open in a new tab (target="_blank") when clicked.*
+
+Content & Structure Requirements:
+Organize the content cleanly based on the resume text provided below. Do not just list text; use an attractive UI layout featuring:
+- A striking Hero Section (Introduction/Objective).
+- A grid or card layout for "Projects" and "Experience" with subtle hover effects.
+- A dedicated "Skills" section using stylized tags or badges (matching the black and purple theme).
+- Education and Certifications styled in a clean timeline or list format.
+
+Code Delivery:
+Provide the complete, self-contained HTML and CSS code (you can embed the CSS inside a <style> tag for easy single-file management). Make sure the code is well-commented so I can easily edit the text in the future.
+
+Here is my resume information to populate the portfolio:
+[PASTE YOUR RESUME TEXT HERE]
